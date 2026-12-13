@@ -101,6 +101,24 @@ export const apps = [
     href: 'https://modriff.com/playground/', cta: 'Open Music Playground',
     icon: '/assets/apps/music-playground.png',
   },
+  {
+    slug: 'modviz', name: 'mõdVïz', mark: 'mõd<i>Vïz</i>', kind: 'Web app',
+    desc: "Slow a chord's frequencies down until they become a polyrhythm, then watch it swing, ring and trace from any angle. Record a clip to share.",
+    href: 'https://modriff.com/viz/', cta: 'Open mõdVïz',
+    icon: '/assets/apps/modviz.png',
+  },
+  {
+    slug: 'modharp', name: 'mõdHärp', mark: 'mõd<i>Härp</i>', kind: 'Web app',
+    desc: 'A touch strum instrument: hold a chord with one hand, slide across the strings with the other, and a band plays along underneath.',
+    href: 'https://modriff.com/modharp/', cta: 'Open mõdHärp',
+    icon: '/assets/apps/modharp.png',
+  },
+  {
+    slug: 'modkeys', name: 'mõdKeys', mark: 'mõd<i>Keys</i>', kind: 'Web app',
+    desc: 'A piano teacher that listens. Watch a tune, then play it on your own piano; mõdKeys hears each note through the mic and gives stars.',
+    href: 'https://modriff.com/piano/', cta: 'Open mõdKeys',
+    icon: '/assets/apps/modkeys.png',
+  },
 ];
 
 export const social = [

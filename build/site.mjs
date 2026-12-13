@@ -203,12 +203,12 @@ ${mine.map(tile).join('\n')}
 const appsPage = ['apps/index.html', page({
   path: '/apps/',
   title: 'Apps',
-  description: 'Music apps by Ben Handel: mõdRïff, mõdScore and Music Playground.',
+  description: 'Music apps by Ben Handel: mõdRïff, mõdScore, Music Playground, mõdVïz, mõdHärp and mõdKeys.',
   current: 'apps',
   body: `
 <section class="band first" aria-labelledby="h-apps">
   <h1 id="h-apps" class="page-h">Apps</h1>
-  <p class="section-lede">Music software by Ben Handel: the mõd apps. All three run free in your browser on modriff.com and keep your work on your device; mõdRïff is also on iPhone, iPad and Mac.</p>
+  <p class="section-lede">Music software by Ben Handel: the mõd apps. All of them run free in your browser on modriff.com and keep your work on your device; mõdRïff is also on iPhone, iPad and Mac.</p>
   ${appList()}
 </section>
 `,
