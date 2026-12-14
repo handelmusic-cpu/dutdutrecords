@@ -272,3 +272,36 @@ body.has-player .foot { padding-bottom: calc(120px + env(safe-area-inset-bottom)
 @media (max-width: 360px) { .top { gap: 8px; } .top nav { gap: 0; } .top nav a { padding: 10px 7px; font-size: 14px; } }
 @media (max-width: 420px) { .app { grid-template-columns: 52px minmax(0, 1fr); gap: 14px; } .app-icon { width: 52px; height: 52px; border-radius: 13px; } }
 .app h3 i { font-style: italic; }
+
+/* ---------- Ben's page (/ben/) ---------- */
+/* His mark is the label's ring with the dot moved off-centre, so it reads as kin, not the same. */
+.me-mark::after { margin: 0; left: auto; right: -1px; top: -1px; background: var(--yellow); }
+.me-hero {
+  max-width: var(--wrap); margin: 0 auto; padding: clamp(32px, 6vw, 72px) var(--gut) 0;
+  display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: clamp(24px, 5vw, 64px); align-items: center;
+}
+.me-hero > div { container-type: inline-size; min-width: 0; }
+.me-hero .lede { margin-bottom: 14px; }
+.me-photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-bottom: 14px solid var(--pink); background: var(--paper-2); }
+/* Stand-in until there is a photo: his initials, wide and heavy, on the label's pink. */
+.me-initials { display: grid; place-items: center; background: var(--pink); color: #fff; container-type: inline-size; border-bottom-color: var(--ink-0); }
+.me-initials span { font-weight: 900; font-stretch: 150%; font-size: 38cqi; letter-spacing: -0.04em; line-height: 1; }
+.me-tag { font-weight: 700; font-size: clamp(18px, 2.1vw, 21px); color: var(--ink-2); margin-bottom: 18px; }
+.me-make { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 20px clamp(16px, 3vw, 32px); }
+.me-make li { border-top: 8px solid var(--ink); padding-top: 14px; }
+.me-make h3 { font-size: clamp(22px, 2.6vw, 28px); font-weight: 800; font-stretch: 120%; margin-bottom: 6px; }
+.me-make h3 a { text-decoration: none; }
+.me-make h3 a:hover { text-decoration: underline; text-decoration-color: var(--ink); }
+.me-make p { color: var(--ink-2); }
+.me-apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(160px, 42vw), 1fr)); gap: 24px clamp(12px, 2vw, 22px); }
+.me-apps a { display: grid; gap: 4px; justify-items: start; text-decoration: none; }
+.me-apps img { width: 72px; height: 72px; border-radius: 18px; margin-bottom: 8px; background: var(--paper-2); }
+.me-app-name { font-weight: 800; font-stretch: 120%; font-size: 19px; }
+.me-app-name i { font-style: italic; }
+.me-apps a:hover .me-app-name { text-decoration: underline; text-decoration-color: var(--pink); }
+.me-app-kind { font-size: 14px; color: var(--ink-2); }
+.sec-head p a { color: inherit; }
+@media (max-width: 760px) {
+  .me-hero { grid-template-columns: 1fr; }
+  .me-photo { max-width: 320px; }
+}

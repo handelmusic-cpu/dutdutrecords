@@ -128,3 +128,20 @@ export const social = [
 ];
 
 export const email = 'handelmusic@gmail.com';
+
+// Ben's own page, dutdutrecords.com/ben/. Written in his voice. `photo` is a path under
+// /ben/photos/ (a portrait, at least 900px on its short side, cropped by the page to 4:5);
+// while it is null the page shows his initials in the label's pink instead of a picture.
+export const ben = {
+  name: 'Ben Handel',
+  tagline: 'Musician and app developer in Southern Indiana.',
+  photo: null,
+  photoAlt: 'Ben Handel',
+  intro: [
+    'I write songs under my own name, make electronic music as Sklermbot, and run Dut Dut Records, a small family label in Southern Indiana.',
+    'I also build music software: the mõd apps. mõdRïff is a groovebox for iPhone, iPad and Mac where every part is always in key; the rest run free in a browser, for writing notation, learning piano, playing chords and teaching music in the classroom.',
+  ],
+  // The artists whose releases appear in his Music section, and how many of them.
+  musicBy: ['Ben Handel', 'Sklermbot'],
+  musicCount: 8,
+};
