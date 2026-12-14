@@ -114,6 +114,12 @@ export const apps = [
     icon: '/assets/apps/modharp.png',
   },
   {
+    slug: 'modsinth', name: 'mõdSïnth', mark: 'mõd<i>Sïnth</i>', kind: 'Web app',
+    desc: 'The synth from mõdRïff, in your browser: pick a sound, play the keys and morph it with one finger.',
+    href: 'https://modriff.com/modsinth/', cta: 'Open mõdSïnth',
+    icon: '/assets/apps/modsinth.png',
+  },
+  {
     slug: 'modkeys', name: 'mõdKeys', mark: 'mõd<i>Keys</i>', kind: 'Web app',
     desc: 'A piano teacher that listens. Watch a tune, then play it on your own piano; mõdKeys hears each note through the mic and gives stars.',
     href: 'https://modriff.com/piano/', cta: 'Open mõdKeys',
