@@ -90,9 +90,9 @@ export const apps = [
     icon: '/assets/apps/modriff.png',
   },
   {
-    slug: 'modscore', name: 'mõdScore', mark: 'mõd<i>Score</i>', kind: 'Web app',
+    slug: 'modscore', name: 'mõdStäff', mark: 'mõd<i>Stäff</i>', kind: 'Web app',
     desc: 'Write music notation on your phone. Tap notes onto the staff, hear them back, and keep your scores on the device.',
-    href: 'https://modriff.com/score/', cta: 'Open mõdScore',
+    href: 'https://modriff.com/score/', cta: 'Open mõdStäff',
     icon: '/assets/apps/modscore.png',
   },
   {
@@ -102,9 +102,9 @@ export const apps = [
     icon: '/assets/apps/music-playground.png',
   },
   {
-    slug: 'modviz', name: 'mõdVïz', mark: 'mõd<i>Vïz</i>', kind: 'Web app',
+    slug: 'modviz', name: 'mõdRatio', mark: 'mõd<i>Ratio</i>', kind: 'Web app',
     desc: "Slow a chord's frequencies down until they become a polyrhythm, then watch it swing, ring and trace from any angle. Record a clip to share.",
-    href: 'https://modriff.com/viz/', cta: 'Open mõdVïz',
+    href: 'https://modriff.com/viz/', cta: 'Open mõdRatio',
     icon: '/assets/apps/modviz.png',
   },
   {
