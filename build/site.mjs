@@ -218,7 +218,7 @@ ${mine.map(tile).join('\n')}
 const appsPage = ['apps/index.html', page({
   path: '/apps/',
   title: 'Apps',
-  description: 'Music apps by Ben Handel: mõdRïff, mõdScore, Music Playground, mõdVïz, mõdHärp and mõdKeys.',
+  description: 'Music apps by Ben Handel: mõdRïff, mõdStäff, Music Playground, mõdRatio, mõdHärp and mõdKeys.',
   current: 'apps',
   body: `
 <section class="band first" aria-labelledby="h-apps">

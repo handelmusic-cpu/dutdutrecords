@@ -7,7 +7,7 @@ Plain static files served by GitHub Pages. No framework, no CDN, no web fonts fr
 other companies (Anybody is self-hosted, OFL). The one third-party embed is the
 Bandcamp follow button in About.
 
-The apps themselves (mõdRïff, mõdScore, Music Playground) live together on modriff.com;
+The apps themselves (mõdRïff, mõdStäff, Music Playground) live together on modriff.com;
 the apps page here lists them, and `/apps/modscore/` and `/apps/music-playground/` only
 forward there (they were hosted here briefly).
 
